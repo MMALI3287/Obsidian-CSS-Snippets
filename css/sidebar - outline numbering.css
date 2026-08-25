@@ -1,0 +1,24 @@
+/* ==================================================================
+   Sidebar - outline numbering
+   ------------------------------------------------------------------
+   Author:   sailKite
+   Source:   https://discord.com/channels/686053708261228577/702656734631821413/1172421139931340810
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+[data-type="outline"] .workspace-leaf-content-hrx {
+  counter-reset: outline-c;
+}
+
+[data-type="outline"] .tree-item {
+  counter-increment: outline-c;
+}
+
+[data-type="outline"] .tree-item-children {
+  counter-reset: outline-c;
+}
+
+[data-type="outline"] .tree-item-self .tree-item-inner::before {
+  content: counters(outline-c, ".") ". ";
+  font-variant-numeric: tabular-nums;
+}

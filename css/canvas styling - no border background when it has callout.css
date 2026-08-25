@@ -1,0 +1,13 @@
+/* ==================================================================
+   Canvas styling - no border background when it has callout
+   ------------------------------------------------------------------
+   Author:   ryanjamurphy
+   Source:   https://discord.com/channels/686053708261228577/1050087185602334833/1256254611837157437
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.canvas-node-container:has(div.callout) {
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+}

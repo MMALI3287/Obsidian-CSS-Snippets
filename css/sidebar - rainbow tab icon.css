@@ -1,0 +1,24 @@
+/* ==================================================================
+   Sidebar - rainbow tab icon
+   ------------------------------------------------------------------
+   Author:   ebullient
+   Source:   https://discord.com/channels/686053708261228577/702656734631821413/930097778741354517
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.workspace-tab-header[aria-label="colors"]
+  > .workspace-tab-header-inner
+  > .workspace-tab-header-inner-icon {
+  width: 17px;
+  height: 17px;
+  background: linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet);
+  border-radius: 4px;
+}
+
+/* Hides the default SVG icon so only the color block displays */
+.workspace-tab-header[aria-label="colors"]
+  > .workspace-tab-header-inner
+  > .workspace-tab-header-inner-icon
+  > svg {
+  display: none;
+}

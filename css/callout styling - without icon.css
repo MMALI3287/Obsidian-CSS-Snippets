@@ -1,0 +1,10 @@
+/* ==================================================================
+   Callout styling - without icon
+   ------------------------------------------------------------------
+   Author:   rushi
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.callout:is([data-callout-metadata="noicon"]) .callout-icon {
+  display: none;
+}

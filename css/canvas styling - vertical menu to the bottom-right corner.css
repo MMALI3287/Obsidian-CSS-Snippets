@@ -1,0 +1,15 @@
+/* ==================================================================
+   Canvas styling - vertical menu to the bottom-right corner
+   ------------------------------------------------------------------
+   Author:   TfTHacker
+   Source:   https://discord.com/channels/686053708261228577/1050087185602334833/1179102651372286032
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.canvas-card-menu {
+  left: unset;
+  transform: unset;
+  right: 7px;
+  display: unset;
+  bottom: 50px;
+}

@@ -1,0 +1,22 @@
+/* ==================================================================
+   Callout styling - scroller callout
+   ------------------------------------------------------------------
+   Author:   FireIsGood
+   Source:   https://discord.com/channels/686053708261228577/702656734631821413/1103116637529456720
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+[data-callout="scroller"] {
+  --callout-color: 255, 0, 0;
+  /* Replace this with rgb values */
+  --shown-line-count: 8;
+  /* Replace this with the number of text lines to show */
+}
+
+[data-callout="scroller"] .callout-title {
+  display: none;
+}
+
+[data-callout="scroller"] .callout-content {
+  max-height: calc(var(--line-height-normal) * 1rem * var(--shown-line-count));
+}

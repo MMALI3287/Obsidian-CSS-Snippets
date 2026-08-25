@@ -1,0 +1,27 @@
+/* ==================================================================
+   List styling (unordered) - coloured list
+   ------------------------------------------------------------------
+   Author:   PipeItToDevNull
+   Source:   https://discord.com/channels/686053708261228577/931552763467411487/1191770874483834960
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.HyperMD-list-line-1,
+ul [data-line="0"] {
+  color: deeppink;
+}
+
+.HyperMD-list-line-2,
+ul [data-line="1"] {
+  color: dodgerblue;
+}
+
+.HyperMD-list-line-3,
+ul [data-line="2"] {
+  color: green;
+}
+
+.HyperMD-list-line-4,
+ul [data-line="3"] {
+  color: var(--text-normal);
+}

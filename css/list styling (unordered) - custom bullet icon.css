@@ -1,0 +1,16 @@
+/* ==================================================================
+   List styling (unordered) - custom bullet icon
+   ------------------------------------------------------------------
+   Author:   SlRvb, kneecaps
+   Source:   https://discord.com/channels/686053708261228577/931552763467411487/1022340935721439242
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.list-bullet.list-bullet.list-bullet:after {
+  content: "◈";
+  height: unset;
+  width: unset;
+  background: transparent;
+  margin-top: 5px;
+  color: var(--text-accent);
+}

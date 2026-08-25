@@ -1,0 +1,32 @@
+/* ==================================================================
+   Callout styling - author callout
+   ------------------------------------------------------------------
+   Author:   rushi
+   Source:   https://discord.com/channels/686053708261228577/702656734631821413/1096863934100807701
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.callout[data-callout="author"] {
+  display: flex;
+  flex-direction: column;
+  --callout-icon: user;
+  --callout-color: var(--background-secondary-alt);
+  box-shadow: var(--shadow-s);
+  border-left: 4px solid var(--interactive-accent);
+  border-radius: var(--radius-s);
+  padding: var(--size-4-3) var(--size-4-4);
+}
+
+.callout[data-callout="author"] .callout-content {
+  order: 1;
+}
+
+.callout[data-callout="author"]>.callout-title {
+  order: 2;
+  display: flex;
+  justify-content: flex-end;
+  font-style: italic;
+  font-size: var(--font-small);
+  color: var(--text-muted);
+  padding: 0;
+}

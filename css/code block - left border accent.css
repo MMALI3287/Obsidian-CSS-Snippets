@@ -1,0 +1,14 @@
+/* ==================================================================
+   Code block - left border accent
+   ------------------------------------------------------------------
+   Author:   rushi
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.markdown-rendered pre {
+  border-left: solid var(--color-accent);
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  border-left: solid var(--color-accent);
+}

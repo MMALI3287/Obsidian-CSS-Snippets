@@ -1,0 +1,20 @@
+/* ==================================================================
+   Titlebar - breadcrumb separator
+   ------------------------------------------------------------------
+   Author:   sailKite
+   Source:   https://discord.com/channels/686053708261228577/702656734631821413/1088453662352887828
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+body {
+  --file-header-justify: left:
+}
+
+.view-header-breadcrumb-separator {
+  font-size: 0px;
+}
+
+.view-header-breadcrumb-separator::after {
+  content: "»";
+  font-size: var(--file-header-font-size);
+}

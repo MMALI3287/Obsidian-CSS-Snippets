@@ -1,0 +1,13 @@
+/* ==================================================================
+   Stacked tabs - vertical title
+   ------------------------------------------------------------------
+   Author:   TheEmperor
+   Source:   https://forum.obsidian.md/t/vertical-tabs-for-more-efficient-use-of-space-and-easier-faster-navigation/42987/10?u
+   Tested:   Obsidian 1.12.7, default theme
+   ================================================================== */
+
+.workspace .mod-root .workspace-tabs.mod-stacked .workspace-tab-container .workspace-tab-header-inner-title {
+  text-orientation: upright;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+}
