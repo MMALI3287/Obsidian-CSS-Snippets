@@ -1,0 +1,41 @@
+/* ==================================================================
+   Editor - note width control
+   ------------------------------------------------------------------
+   Author:   written to fill a gap in the collection
+   Purpose:  Override "Readable line length" per note instead of
+             globally, so most notes stay narrow and comfortable while
+             tables, wide code and dashboards get room to breathe.
+   Uses:     --file-line-width, the variable current Obsidian reads for
+             readable line length.
+   ================================================================== */
+
+/* Per-note widths. Add one to a note's frontmatter:
+
+       ---
+       cssclasses:
+         - wide-view
+       ---
+
+   Requires "Readable line length" to be ON in
+   Settings -> Editor, otherwise notes are already full width. */
+
+body .wide-view {
+  --file-line-width: 1100px;
+}
+
+body .full-view {
+  --file-line-width: 100%;
+}
+
+body .narrow-view {
+  --file-line-width: 550px;
+}
+
+/* Want a different default for every note? Uncomment this and set the
+   width you like - it replaces Obsidian's built-in 700px. */
+
+/*
+body {
+  --file-line-width: 850px;
+}
+*/

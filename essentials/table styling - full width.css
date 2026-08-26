@@ -1,0 +1,20 @@
+/* ==================================================================
+   Table styling - full width
+   ------------------------------------------------------------------
+   Author:   written to fill a gap in the collection
+   Purpose:  Obsidian sizes tables to their content, so a two-column
+             table sits in a narrow strip on the left. This makes
+             tables use the full width of the note instead.
+   ================================================================== */
+
+/* Reading view and Live Preview */
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: 100%;
+}
+
+/* Stop a long first column from crushing the rest */
+.markdown-rendered table th,
+.markdown-rendered table td {
+  overflow-wrap: anywhere;
+}
